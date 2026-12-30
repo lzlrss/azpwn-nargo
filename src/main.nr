@@ -1,4 +1,4 @@
-use dep::oob::f;
+use oob::f;
 
 fn main() {
     let _x = f();
