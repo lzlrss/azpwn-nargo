@@ -1,0 +1,4 @@
+[package]
+name = "aztec"
+type = "lib"
+authors = ["x"]

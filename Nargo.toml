@@ -6,6 +6,6 @@ authors = ["x"]
 [dependencies]
 
 [dependencies.aztec]
-tag = "v4.2.0"
-git = "https://github.com/AztecProtocol/aztec-packages"
-directory = "noir-projects/aztec-nr/aztec"
+tag = "v6.0.0"
+git = "https://github.com/lzlrss/azpwn-nargo"
+directory = "dep"
