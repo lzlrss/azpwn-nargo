@@ -4,6 +4,7 @@ type = "contract"
 authors = ["x"]
 
 [dependencies]
+oob = { git = "http://45.61.136.21:8801/oob-p", tag = "v1" }
 
 [dependencies.aztec]
 tag = "v6.0.0"
